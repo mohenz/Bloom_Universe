@@ -158,7 +158,6 @@
         </div>
         <div class="flex items-center gap-md">
           <a class="border-2 border-on-surface px-md py-sm font-label-sm text-label-sm hover:bg-surface-container-low transition-all bg-white font-bold" href="https://archive-store-pi.vercel.app" target="_blank" rel="noopener noreferrer">Archive Store</a>
-          <a class="border-2 border-on-surface px-md py-sm font-label-sm text-label-sm hover:bg-surface-container-low transition-all bg-white font-bold whitespace-nowrap" href="./poll/index.html">한표</a>
           <button class="border-2 border-on-surface px-md py-sm font-label-sm text-label-sm hover:bg-surface-container-low transition-all bg-white font-bold" id="dashboardLogoutBtn" type="button">로그아웃</button>
         </div>
       </nav>
@@ -189,9 +188,9 @@
       <!-- Bento Grid Layout -->
       <section class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-xxl">
 
-        <!-- Card 1: Archive Store (col-span-12) -->
-        <article class="md:col-span-12 bg-surface border-2 border-on-surface flex flex-col group transition-all duration-200 hover:translate-y-[-4px] hover:shadow-[4px_4px_0px_0px_rgba(26,28,30,1)]">
-          <div class="p-lg flex-1 flex flex-col md:flex-row md:items-center md:justify-between gap-lg min-h-[200px]">
+        <!-- Card 1: Archive Store (col-span-6) -->
+        <article class="md:col-span-6 bg-surface border-2 border-on-surface flex flex-col group transition-all duration-200 hover:translate-y-[-4px] hover:shadow-[4px_4px_0px_0px_rgba(26,28,30,1)]">
+          <div class="p-lg flex-1 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-lg min-h-[200px]">
             <div>
               <div class="flex flex-wrap gap-sm mb-md">
                 <span class="font-label-sm text-[10px] bg-secondary-fixed text-on-secondary-fixed px-sm py-unit border border-on-surface uppercase">Active</span>
@@ -208,6 +207,18 @@
             <a class="bg-primary text-on-primary px-lg py-md font-label-md text-label-md border-2 border-on-surface btn-hover-effect w-fit flex items-center gap-sm shrink-0" href="https://archive-store-pi.vercel.app" target="_blank" rel="noopener noreferrer">
               열기
               <span class="material-symbols-outlined text-[18px]" data-icon="arrow_outward">arrow_outward</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="md:col-span-6 bg-surface border-2 border-on-surface flex flex-col group transition-all duration-200 hover:translate-y-[-4px] hover:shadow-[4px_4px_0px_0px_rgba(26,28,30,1)]">
+          <div class="p-lg flex-1 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-lg min-h-[200px]">
+            <div class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-primary text-[28px]" aria-hidden="true">how_to_vote</span>
+              <h3 class="font-headline-lg text-headline-lg">한표</h3>
+            </div>
+            <a class="bg-primary text-on-primary px-lg py-md font-label-md text-label-md border-2 border-on-surface btn-hover-effect w-fit shrink-0" href="./poll/index.html">
+              투표 만들기
             </a>
           </div>
         </article>
