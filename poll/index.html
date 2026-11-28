@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>한표 · Bloom Universe</title>
+  <link rel="stylesheet" href="/poll/style.css">
+  <script type="module" src="/poll/features.js"></script>
+</head>
+<body>
+  <header class="top"><nav><a class="brand" href="/poll/index.html"><span aria-hidden="true">✓</span> 한표</a></nav></header>
+  <main>
+    <section class="intro"><h1 id="heading">새 투표 만들기</h1><p id="summary" role="status"></p></section>
+    <p id="error" class="error" role="alert" hidden></p>
+    <form id="create" class="card" hidden>
+      <label for="title">투표 제목</label>
+      <input id="title" name="title" maxlength="100" placeholder="예: 오늘 저녁 뭐 먹을까요?" required>
+      <fieldset>
+        <legend>선택지</legend>
+        <div id="options"></div>
+        <button type="button" id="add" class="secondary">＋ 선택지 추가</button>
+      </fieldset>
+      <label class="nickname-setting"><input type="checkbox" name="requiresNickname"> 별명으로 참여 (무기명)</label>
+      <button class="primary">투표 만들기</button>
+    </form>
+    <form id="vote" class="card" hidden>
+      <div id="nickname-field" hidden>
+        <label for="nickname">별명</label>
+        <input id="nickname" name="nickname" maxlength="24" placeholder="예: 다람쥐" autocomplete="off">
+        <p id="nickname-note">별명은 저장되지 않으며 결과에도 표시되지 않아요.</p>
+      </div>
+      <fieldset><legend>선택지</legend><div id="choices"></div></fieldset>
+      <button class="primary" id="cast">투표하기</button>
+    </form>
+    <section id="share" class="share" hidden>
+      <span id="copy-status" role="status"></span>
+      <button type="button" class="secondary" id="copy">링크 복사</button>
+      <a href="/poll/index.html">새 투표 만들기</a>
+    </section>
+  </main>
+  <template id="option-template">
+    <div class="option"><input name="option" maxlength="60"><button type="button" class="remove">×</button></div>
+  </template>
+  <template id="choice-template">
+    <label class="choice">
+      <input type="radio" name="choice" required>
+      <span class="choice-label"><span class="label-text"></span>
+        <span class="meter" aria-hidden="true"><span></span></span>
+      </span>
+      <span class="count"></span>
+    </label>
+  </template>
+</body>
+</html>
